@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @igor-2012-killer
+/src/backend/database.py      @igor-2012-killer
+/src/backend/routers/auth.py  @igor-2012-killer
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @igor-2012-killer
